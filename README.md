@@ -3,10 +3,10 @@
 > A curated collection of high-quality, production-ready skills for AI coding agents.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Skills](https://img.shields.io/badge/Skills-10-green.svg)](#-skills-catalog)
+[![Skills](https://img.shields.io/badge/Skills-11-green.svg)](#-skills-catalog)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
-Empower your AI coding assistant with a comprehensive set of skills that cover every aspect of software development — from code review to API design, from security scanning to performance optimization.
+Empower your AI coding assistant with a comprehensive set of skills that cover every aspect of software development - from code review to API design, from security scanning to performance optimization.
 
 
 ## 🚀 Quick Start
@@ -52,6 +52,7 @@ Generate unit tests for this user service using the test-generator skill.
 | [**Database Helper**](skills/database-helper/SKILL.md) | Schema design, query optimization, and migrations | Database design, performance tuning, ORMs |
 | [**Performance Optimizer**](skills/performance-optimizer/SKILL.md) | Identify and resolve performance bottlenecks | Profiling, caching strategies, algorithm optimization |
 | [**Prompt Enhancer**](skills/prompt-enhancer/SKILL.md) | Transform vague prompts into effective AI instructions | Better AI interactions, prompt engineering |
+| [**TweetClaw**](skills/tweetclaw/SKILL.md) | X/Twitter automation through TweetClaw and OpenClaw | Scrape tweets, search replies, post, monitor, webhooks |
 
 
 ## ⚙️ Configuration
