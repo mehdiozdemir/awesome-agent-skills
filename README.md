@@ -52,6 +52,7 @@ Generate unit tests for this user service using the test-generator skill.
 | [**Database Helper**](skills/database-helper/SKILL.md) | Schema design, query optimization, and migrations | Database design, performance tuning, ORMs |
 | [**Performance Optimizer**](skills/performance-optimizer/SKILL.md) | Identify and resolve performance bottlenecks | Profiling, caching strategies, algorithm optimization |
 | [**Prompt Enhancer**](skills/prompt-enhancer/SKILL.md) | Transform vague prompts into effective AI instructions | Better AI interactions, prompt engineering |
+| [**X Twitter Scraper**](skills/x-twitter-scraper/SKILL.md) | Use Xquik for X data, MCP, monitoring, webhooks, and confirmation-gated publishing workflows | Social data extraction, account monitoring, API automation |
 
 
 ## ⚙️ Configuration
